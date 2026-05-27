@@ -1,0 +1,51 @@
+<resources>
+
+    <!-- MAIN PAGE -->
+    <string name="app_name">PORTFOLIO APP</string>
+    <string name="use"><i>Design.Develop.Create</i></string>
+    <string name="start"><b><i>Get Started</i></b></string>
+
+    <string name="profile">Profile photo</string>
+    <string name="profile_image_desc">Profile image</string>
+    <string name="name"><center>Aarthi</center></string>
+    <string name="android"><center>Android Developer 👩‍💻</center></string>
+    <string name="passionate"><center>🚀 Passionate UI/UX Developer  </center></string>
+    <string name="projects">Projects</string>
+    <string name="about">About Me</string>
+    <string name="contact">Contact</string>
+    <string name="skills">Skills</string>
+
+    <string name="Projects">Projects</string>
+    <string name="calculator">Calculator App</string>
+    <string name="first">First App</string>
+    <string name="login">Login Page</string>
+    <string name="ui_ux">UI-UX Interface</string>
+
+    <string name="Skills">SKILLS</string>
+    <string name="html">HTML</string>
+    <string name="javascript">JavaScript</string>
+    <string name="css">CSS</string>
+    <string name="python">Python</string>
+    <string name="mern">MERN</string>
+    <string name="c">C++</string>
+    <string name="dbms">DBMS</string>
+    <string name="home">🏠 Home</string>
+
+    <string name="About">About Me</string>
+    <string name="motivate">🌟 Self Motivated</string>
+    <string name="design">🎨 I love designing apps that feel
+easy, smooth, and user-friendly.</string>
+    <string name="learn">⚡ Quick Learner</string>
+    <string name="focus">📱 I focus on making apps that are
+ clean, modern, and attractive</string>
+    <string name="better">🔥 I try to make every project
+better than the last one.</string>
+    <string name="improve">💡 Always learning and improving</string>
+
+
+    <string name="Contact">CONTACT</string>
+    <string name="email">Email: </string>
+    <string name="mail">aarthi@12345gmail.com</string>
+    <string name="phone">Mobile: </string>
+    <string name="num">9876543210</string>
+</resources>

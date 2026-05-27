@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="task">#D9D9D9</color>
+    <color name="text">#000000</color>
+    <color name="home">#11998E</color>
+    <color name="white">#FFFFFF</color>
+
+</resources>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="40dp">
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/prof"
+            android:contentDescription="@string/profile_image_desc"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/profile"
+            android:textSize="28sp"
+            android:textColor="@color/text"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/name"
+            android:textSize="28sp"
+            android:textColor="@color/text"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/android"
+            android:textStyle="bold"
+            android:textSize="28sp"
+            android:textColor="@color/text"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/passionate"
+            android:textSize="28sp"
+            android:textColor="@color/text"
+            android:layout_marginBottom="35dp"/>
+
+        <!-- PROJECTS -->
+
+        <Button
+            android:id="@+id/projectsBtn"
+            android:layout_width="244dp"
+            android:layout_height="wrap_content"
+            android:text="@string/projects"
+            android:textSize="24sp"
+            android:layout_marginBottom="25dp"
+            android:textColor="@color/text"
+            android:backgroundTint="@color/task"/>
+
+        <!-- SKILLS -->
+
+        <Button
+            android:id="@+id/skillsBtn"
+            android:layout_width="244dp"
+            android:layout_height="wrap_content"
+            android:text="@string/skills"
+            android:textSize="24sp"
+            android:layout_marginBottom="25dp"
+            android:textColor="@color/text"
+            android:backgroundTint="@color/task"/>
+
+        <!-- ABOUT -->
+
+        <Button
+            android:id="@+id/aboutBtn"
+            android:layout_width="244dp"
+            android:layout_height="wrap_content"
+            android:text="@string/about"
+            android:textSize="24sp"
+            android:layout_marginBottom="25dp"
+            android:textColor="@color/text"
+            android:backgroundTint="@color/task"/>
+
+        <!-- CONTACT -->
+
+        <Button
+            android:id="@+id/contactBtn"
+            android:layout_width="244dp"
+            android:layout_height="wrap_content"
+            android:textSize="24sp"
+            android:text="@string/contact"
+            android:textColor="@color/text"
+            android:backgroundTint="@color/task"/>
+
+    </LinearLayout>
+
+</ScrollView>

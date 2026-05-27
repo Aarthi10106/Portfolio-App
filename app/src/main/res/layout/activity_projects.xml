@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/gradient_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="110dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/Projects"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:textColor="@color/text"/>
+
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0.5dp"
+        android:background="@color/text"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingTop="35dp">
+
+            <TextView
+                android:layout_width="290dp"
+                android:layout_height="35dp"
+                android:text="@string/calculator"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:layout_marginBottom="50dp"
+                android:background="@drawable/rounded_box"/>
+
+            <TextView
+                android:layout_width="290dp"
+                android:layout_height="35dp"
+                android:text="@string/first"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:layout_marginBottom="50dp"
+                android:background="@drawable/rounded_box"/>
+
+            <TextView
+                android:layout_width="290dp"
+                android:layout_height="35dp"
+                android:text="@string/login"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:layout_marginBottom="50dp"
+                android:background="@drawable/rounded_box"/>
+
+            <TextView
+                android:layout_width="290dp"
+                android:layout_height="35dp"
+                android:text="@string/ui_ux"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:layout_marginBottom="50dp"
+                android:background="@drawable/rounded_box"/>
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/homeBtn"
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+            android:text="@string/home"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/home"/>
+
+    </LinearLayout>
+
+</LinearLayout>
